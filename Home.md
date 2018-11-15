@@ -1,5 +1,7 @@
 # AliX User Documentation
 
+[Functionalities](functionalities)
+
 [Configuration ](config)
 
 [Customisation ](customisation)
