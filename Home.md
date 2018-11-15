@@ -1,3 +1,3 @@
 # AliX Uer Documentation
 
-[aaa](config)
+[Configuration ](config)
