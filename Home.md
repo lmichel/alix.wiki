@@ -1,4 +1,4 @@
-# AliX Uer Documentation
+# AliX User Documentation
 
 [Configuration ](config)
 
