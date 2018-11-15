@@ -1,4 +1,4 @@
-# AliX User Documentation
+# User Documentation
 
 [Functionalities](functionalities)
 
