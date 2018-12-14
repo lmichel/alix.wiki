@@ -32,7 +32,7 @@
   ![image](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-13%2017-04-29.png)
 #### 7. Region Editor
 Polygonal regions can be plotted over the view. A user handler can be called when the polygon is closed. This feature can be set up searches by regions or cutout services. In addition, a footprint can be drawn by an API callback. This might be used to visualize cutout limits.
-
+  ![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-11-27%2017-08-37.png)
   ![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-13%2018-18-59.png)
 #### 8. Filter
 
