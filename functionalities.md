@@ -2,15 +2,15 @@
 ---
 
 #### 1. Target Search
-- **Default Position:** The default center position and fov of aladin view is located as configured in the ==field== of ==defaultView==.
+- **Default Position:** The default center position and fov of aladin view is located as configured in the _field_ of _defaultView_.
 
-- **Search Position:** By the way, we can also search whatever position by ==name or coordinates==（ra dec) that will ==be recorded in the list and can be returned== in case of need.
+- **Search Position:** By the way, we can also search whatever position by _name or coordinates_（ra dec) that will _be recorded in the list and can be returned_ in case of need.
 
 #### 2. Survey Search
-- **List of selection:** Users can ==enter their request==, meanwhile survey search will provide a selection of ==HiPS resources correspondent== with the query that keeps being updated .
+- **List of selection:** Users can _enter their request_, meanwhile survey search will provide a selection of _HiPS resources correspondent_ with the query that keeps being updated .
 
 - **Abstract:** Besides,the abstract of each HiPS resource can be consulted on clicking the list item.
-- **Display:**  we can click the name to display the corresponding survey,which will also ==be recorded in the list and can be rechosen== in case of need without searching again.
+- **Display:**  we can click the name to display the corresponding survey,which will also _be recorded in the list and can be rechosen_ in case of need without searching again.
 
   ![image](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2010-55-43.png)
 
