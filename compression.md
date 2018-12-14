@@ -89,11 +89,22 @@ module.exports = {
   ]
 }
 ```
-We need to enter where the node_modules is located and then call the 'npm start'.
+###### 1. Import the files we need in the entry js.
+
+```js
+//packager/webpack/app/main.js
+import '../../../styleimport/jquery-ui.min.css';	   
+import '../../../styleimport/bootstrap-3.3.7/bootstrap.min.css';
+import '../../../styleimport/menuDemo/livedemo.css';
+import   "../../../styleimport/jquery.ui.theme.css";
+import	 "../../../styleimport/jquery.ui.dialog.css";
+import	 "../../../styleimport/spectrum.css";
+```
+###### 2.We need to enter where the node_modules is located and then call the 'npm start'.
 For example , here the root directory is **/packager/webpack**
 ![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2015-00-08.png)
 
-The result _'style_bundle'_ will be put into the **/packager/webpack/public** as configured in the webpack.config.js 
+###### 3.The result _'style_bundle'_ will be put into the **/packager/webpack/public** as configured in the webpack.config.js 
 ##### 3. Result
 In ALiX , we packed all import css files in the `style_bundle.css`. The css specific for ALiX '`aladinliteX.css`' is not included so as to alter and optimize the style more easily. So if you want to integrate ALiX in your own project, don't forget to import the three css highlight files following. 
 - [x] `aladin.css`
