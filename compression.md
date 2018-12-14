@@ -46,16 +46,33 @@ Once we run the webpack, it goes into our entry point (main.js) searches and fig
 
 We can packed js and css seperately by install the ==extract-text-webpack-plugin==. Here in this project we've only packed the css files. 
 
-```js
+```javascript
 // use npm 
 >npm install extract-text-webpack-plugin --save-dev
 ```
 
-```
+```js
 //webpack.config.js
 const ExtractTextPlugin = require("extract-text-webpack-plugin");
-
 module.exports = {
+		
+  mode: 'development',
+
+ target: 'node',
+	  node: {
+		   fsevents: "empty",
+		   fs: "empty",
+		   child_process: "empty",
+		   //global: false
+		},
+  entry: __dirname+"/app/Main.js",//The only access file .Only!!!
+  output: {
+   path:__dirname+"/public",//where to put the bundle file
+    filename: "bundle.js",
+   // library: "my-library",
+   // libraryTarget: "umd"
+  },
+......,
   module: {
     rules: [
       {
@@ -72,7 +89,11 @@ module.exports = {
   ]
 }
 ```
+We need to enter where the node_modules is located and then call the 'npm start'.
+For example , here the root directory is /package/webpack
+![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2015-00-08.png)
 
+The result 'style_bundle' will be put into the /package/webpack/public as configured in the webpack.config.js 
 ##### 3. Result
 In ALiX , we packed all import css files in the `style_bundle.css`. The css specific for ALiX '`aladinliteX.css`' is not included so as to alter and optimize the style more easily. So if you want to integrate ALiX in your own project, don't forget to import the three css highlight files following. 
 - [x] `aladin.css`
