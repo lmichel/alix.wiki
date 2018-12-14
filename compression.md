@@ -84,6 +84,7 @@ In ALiX , we packed all import css files in the `style_bundle.css`. The css spec
 > -  livedemo.css
 > -  jquery.ui.theme.css
 > -  jquery.ui.dialog.css
+> -  spectrum.css
 
 
 ***aladinlitX.css needs to be the last one to load.***
