@@ -27,7 +27,7 @@
 - **Storage the info:** Once the bookmark is clicked, all the information of the current view will be all storaged locally,as well as a snapshot of the view which can be downloaded at any time.
 - **Annotation and description:** For each bookmark, a text annotation can be added as a tag or explanation of this view. Besides,there's a description of the view such as position, fov, catalogs displayed can be checked in the history.
 - **Redisplay the view:** It's allowed to redisplay the view storaged whenever we want on clicking the snapshot in the list. If the catalogs of a bookmark is not deleted in the vizieR list right above, the configuration of the catalogs will be kept regardless of whether we change the current view.  
-- **Saved locally:** The record of bookmarks can be always consulted no matter how many times the page refreshes, unless it's deleted manually in the history.
+- **Saved locally:** The record of bookmarks can be always consulted no matter how many times the page refreshes, unless it's deleted manually in the history.Nevertheless,there'll be an alert when there's no more local memory  for a new bookmark.
 
   ![image](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-13%2017-04-29.png)
 #### 7. Region Editor
