@@ -90,10 +90,10 @@ module.exports = {
 }
 ```
 We need to enter where the node_modules is located and then call the 'npm start'.
-For example , here the root directory is /package/webpack
+For example , here the root directory is **/packager/webpack**
 ![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2015-00-08.png)
 
-The result 'style_bundle' will be put into the /package/webpack/public as configured in the webpack.config.js 
+The result _'style_bundle'_ will be put into the **/package/webpack/public** as configured in the webpack.config.js 
 ##### 3. Result
 In ALiX , we packed all import css files in the `style_bundle.css`. The css specific for ALiX '`aladinliteX.css`' is not included so as to alter and optimize the style more easily. So if you want to integrate ALiX in your own project, don't forget to import the three css highlight files following. 
 - [x] `aladin.css`
