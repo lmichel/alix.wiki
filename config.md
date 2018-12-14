@@ -31,7 +31,7 @@ If necessary, a local data sources can be defined as master resource in a extern
 The data source is defined by a templated URL. Users can also provide handlers called when sources are selected '_masterResource.actions.externalProcessing.handlerSelect()_' or deselected  '_masterResource.actions.externalProcessing.handlerDeselect()_'.
 
 
-![sequence diagram](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2011-05-27.png)
+![sequence diagram](https://github.com/lmichel/alix/wiki/webpack.png)
 
 ##### - External settings example
 
