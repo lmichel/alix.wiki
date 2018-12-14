@@ -102,7 +102,7 @@ import	 "../../../styleimport/spectrum.css";
 ```
 ##### 2.Enter where the node_modules is located and then call the 'npm start'.
 For example , here the root directory is **/packager/webpack**
-![](https://github.com/lmichel/alix/blob/master/Capture%20du%202018-12-14%2015-00-08.png)
+![](https://github.com/lmichel/alix/wiki/diagram%20configuration.png)
 
 The result _'style_bundle'_ will be put into the **/packager/webpack/public** as configured in the webpack.config.js 
 ##### 3. Result
