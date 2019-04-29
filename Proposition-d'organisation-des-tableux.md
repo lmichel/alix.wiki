@@ -1,3 +1,5 @@
+> Dans les deux proposition, les conditions pour l'ouverture et la fermeture des tableaux ne sont pas bcp changé.
+> La difference principale c'est le position de "searching list" des images et catalogues.
 ## Proposition 1
 ### 1. 3 tableaux séparés
 #### 1. **Menu(À gauche)**
