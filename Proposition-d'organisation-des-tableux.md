@@ -57,6 +57,7 @@
 - C'est pas mal, il y a de l'idée, mais il faut mieux exploiter la place disponible.
   - La transparence est une bonne idée
 - Il n'est pas nécessaire de vouloir absolument maximiser la partie visible du fond au détriment des panneaux.
+  - Il faut garder en mémoire que dans certains cas, tu dois afficher des textes long (readme + description)
 - Tu pourrais partir sur l'idée que les pastilles de couleurs sont affichées en permanence au haut de la fenêtre, quitte à en ajouter une pour la selection des HiPS
 - Quand tu cliques sur une pastille, la boite d'outils correspndante s'affiche sur la fenêtre et quand tu cliques sur une demande de détail ou que tu fais une requête au MOC server une grande fenêtre couvre la totalité d'Aladin.
 - De cette manière tu aurais la place pour afficher les réglages graphiques des catalogues sur le même boite que la sélection des ressources
