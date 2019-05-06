@@ -124,6 +124,7 @@
 
 ![image](https://github.com/lmichel/alix/wiki/2.10.jpg)
 
+Just un petit detail: le bloc de réglage de l'affichage des catalogues ne peut pas être appelé depuis une pastille car ces réglages concernent tous les catalogues affichés. Il faut que ce panneau s'affiche à partir d'une action sur un catalogue particulier. Je pense qu'il faut garder le petit engrenage attaché à chaque catalogue affiché pour ouvrir ce panneau.
 
 
 
