@@ -61,3 +61,75 @@
 - Tu pourrais partir sur l'idée que les pastilles de couleurs sont affichées en permanence au haut de la fenêtre, quitte à en ajouter une pour la selection des HiPS
 - Quand tu cliques sur une pastille, la boite d'outils correspndante s'affiche sur la fenêtre et quand tu cliques sur une demande de détail ou que tu fais une requête au MOC server une grande fenêtre couvre la totalité d'Aladin.
 - De cette manière tu aurais la place pour afficher les réglages graphiques des catalogues sur le même boite que la sélection des ressources
+
+# New proposition
+8 pastilles
+
+| 8 icons | Function | Click and open | Re-click and close |
+|---|---|---|---|
+| 1(pink) | localiser | TRUE (This icon can be replaced by the top-left block) | TRUE |
+| 2(red) | return to center | FALSE | FALSE |
+| 3(orange) | bookmark | TRUE (3 open the same block as the 4 ) | FALSE |
+| 4(yellow) | history of bookmark | TRUE | TRUE |
+| 5(green) | region editor | TRUE | TRUE |
+| 6(purple) | Image | TRUE | TRUE |
+| 7(blue) | Catalog | TRUE | TRUE |
+| 8(grey) | Configuration | FALSE (The block is controlled by other buttons) | TRUE |
+
+![image](https://github.com/lmichel/alix/wiki/2.11.jpg)
+
+| 8 icons | Function | Click and open | Re-click and close |
+|---|---|---|---|
+| 1(pink) | localiser | TRUE (This icon can be replaced by the top-left block) | TRUE |
+
+
+![image](https://github.com/lmichel/alix/wiki/2.2.jpg)
+
+| 8 icons | Function | Click and open  | Re-click and close |
+|---|---|---|---|
+| 2(red) | return to center | FALSE | FALSE |
+| 3(orange) | bookmark | TRUE (3 open the same block as the 4 ) | FALSE |
+| 4(yellow) | history of bookmark | TRUE | TRUE |
+
+
+![image](https://github.com/lmichel/alix/wiki/2.5.jpg)
+
+| 8 icons | Function | Click and open  | Re-click and close |
+|---|---|---|---|
+| 5(green) | region editor | TRUE | TRUE |
+
+![image](https://github.com/lmichel/alix/wiki/2.6.jpg)
+
+| 8 icons | Function | Click and open  | Re-click and close |
+|---|---|---|---|
+| 6(purple) | Image | TRUE | TRUE |
+
+
+![image](https://github.com/lmichel/alix/wiki/2.6.1.jpg)
+
+| 8 icons | Function | Click and open  | Re-click and close |
+|---|---|---|---|
+| 7(blue) | Catalog | TRUE | TRUE |
+
+
+![image](https://github.com/lmichel/alix/wiki/2.7.jpg)
+### Search the catalog
+![image](https://github.com/lmichel/alix/wiki/2.8.jpg)
+### Show the detail , description or license
+![image](https://github.com/lmichel/alix/wiki/2.9.jpg)
+
+| 8 icons | Function | Click and open  | Re-click and close |
+|---|---|---|---|
+| 8(grey) | Configuration | FALSE (The block is controlled by other buttons) | TRUE |
+
+![image](https://github.com/lmichel/alix/wiki/2.10.jpg)
+
+Just un petit detail: le bloc de réglage de l'affichage des catalogues ne peut pas être appelé depuis une pastille car ces réglages concernent tous les catalogues affichés. Il faut que ce panneau s'affiche à partir d'une action sur un catalogue particulier. Je pense qu'il faut garder le petit engrenage attaché à chaque catalogue affiché pour ouvrir ce panneau.
+
+
+
+
+
+
+
+
