@@ -8,11 +8,12 @@ ALiX is a javascript project developped on eclipse.Besides it's designed as an w
 We use LMpack to compress the js files
 
 ##### 1. Why
+We try to use webpack to compress js files, but it's very difficult to rebuild the configuration file each time we do some modification for the project. LMpack is a code compress tool designed by Laurent Michel. It is based on Linux shell and it is very easy to use. 
 
 ##### 2. How
 - **Create minifier.bash**
 
-LMpack is based on Linux shell. First of all, we should create a file *minifier.bash* in our project. The file structure in Alix is as below.
+First of all, we should create a file *minifier.bash* in our project. The file structure in Alix is as below.
 
   - lmpack
     - alix_packed
@@ -23,7 +24,15 @@ LMpack is based on Linux shell. First of all, we should create a file *minifier.
     - minifier
       - minifier.bash
 - **Declare the file path**
-
+It's important to declare the path of file input and output. 
+```
+alixDir="${script_dir}/../../.."
+outputDir="${script_dir}/../alix_packed" # directory where both packed JS and CSS are stored 
+packedJS=$outputDir/packedJS_alix.js       # name of the file containing the packed JS
+packedJSmin=$outputDir/packedJSmin_alix.js 
+packedJSimport=$outputDir/packedJSimport_alix.js       # name of the file containing the packed JS
+packedJSimportmin=$outputDir/packedJSimportmin_alix.js
+```
 - **Add the js files**
 in minifier.bash, there are 2 array which are used to save the js file, js_array_org and jsimport_array_org. 
 
