@@ -8,7 +8,7 @@ ALiX is a javascript project developped on eclipse.Besides it's designed as an w
 We use LMpack to compress the js files
 
 ##### 1. Why
-We try to use webpack to compress js files, but it's very difficult to rebuild the configuration file each time we do some modification for the project. LMpack is a code compress tool designed by Laurent Michel. It is based on Linux shell and it is very easy to use. 
+We try to use webpack to compress js files, but it's very difficult to rebuild the configuration file each time we do some modification for the project. LMpack is a code compress tool designed by Laurent Michel. It is based on Linux shell and it is very efficient.  
 
 ##### 2. How
 - **Create minifier.bash**
@@ -87,7 +87,7 @@ jsimport_array_org=(
 ```
 - **Compile the js files**
 
-In this step, we need to copy the js files to the output folder. There are 2 functions minifySet and minifySet2
+In this step, we need to copy the js files to the output folder. There are 2 functions minifySet and minifySet2. One is for local js files and the other is for external files. 
 ```
 js_array=() # list of packed js files
 function minifySet(){
@@ -154,6 +154,31 @@ function  packimport() {
 	done
 }
 ```
+- **Script Job**
+
+We have defined all the variables and functions. So how to use it ? Now we need to write the shell statement.
+
+```
+pwd
+echo "=========== copy JS files"
+rm -f $packedJS
+minifySet "${alixDir}/javascript"   \
+    ${js_basic_array[@]} 
+
+echo "=========== Pack JS  files"
+pack 
+
+echo "=========== copy JSimport files"
+rm -f $packedJSimport
+minifySet2 "${alixDir}/jsimports"   \
+    ${js_import_array[@]} 
+    
+echo "=========== Pack JS import files"
+packimport 
+
+echo "=========== Packing is over"
+```
+
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
