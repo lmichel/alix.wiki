@@ -5,9 +5,11 @@
 ALiX is a javascript project developped on eclipse.Besides it's designed as an widget which can be implanted in any other existing protal independant of any specific data source. Therefore it need to be well packaged so as to facilitate the import.The code compression is divided in two parts.
 
 #### - Compression of javascript
-
 We use LMpack to compress the js files
 
+##### 1. Why
+
+##### 2. How
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
