@@ -14,7 +14,6 @@ We use LMpack to compress the js files
 
 LMpack is based on Linux shell. First of all, we should create a file *minifier.bash* in our project. The file structure in Alix is as below.
 
-> packager
   - lmpack
     - alix_packed
       - packedJS_alix.js
