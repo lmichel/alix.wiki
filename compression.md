@@ -156,7 +156,7 @@ function  packimport() {
 ```
 - **Script Job**
 
-We have defined all the variables and functions. So how to use it ? Now we need to write the shell statement.
+We have defined all the variables and functions. So how to use it ? Now we need to write the shell statement. Firstly, we need to pack the JS files. 
 
 ```
 pwd
@@ -178,7 +178,16 @@ packimport
 
 echo "=========== Packing is over"
 ```
+Then, considering that the packed files are too large, we use a jar compress tool to compress the code. 
+```
+echo "=========== Compress JS"
+java -jar ${script_dir}/compiler.jar --js=$packedJS --js_output_file=$packedJSmin
+echo "=========== Compress is over"
 
+echo "=========== Compress JS import"
+java -jar ${script_dir}/compiler.jar --js=$packedJSimport --js_output_file=$packedJSimportmin
+echo "=========== Compress is over"
+```
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
