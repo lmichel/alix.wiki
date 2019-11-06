@@ -10,7 +10,7 @@ We use LMpack to compress the js files
 ##### 1. Why
 
 ##### 2. How
-- **create minifier.bash**
+- **Create minifier.bash**
 
 LMpack is based on Linux shell. First of all, we should create a file *minifier.bash* in our project. The file structure in Alix is as below.
 
@@ -23,7 +23,59 @@ LMpack is based on Linux shell. First of all, we should create a file *minifier.
     - minifier
       - minifier.bash
 
-- **Edit minifier.bash**
+- **Add the js files**
+in minifier.bash, there are 2 array which are used to save the js file, js_array_org and jsimport_array_org. 
+
+```js_array_org=(
+		 "aladin.js"
+		 "AladinUpdate.js" 
+		 "Modalinfo.js"
+		 "Out.js"
+		 "packedLoader.js"
+		 "PageLocation.js"
+		 "Printer.js"
+		 "Processing.js"
+		 "SkyGeometry.js"
+		 "Segment.js"
+	   	 "AstroCoo.js"
+	   	 "LibraryMap.js"
+	   	 "LibraryCatalog.js"
+	   	 "MasterResource.js"
+	   	 "AladinLiteView.js"
+	   	 "AladinLite_v.js"
+	   	 "AladinLite_c.js"
+	   	 "Historique_m.js"
+	   	 "Historique_v.js"	
+	   	 "RegionEditor_v.js"
+	   	 "RegionEditor_m.js"
+	   	 "RegionEditor_c.js"
+	   	 "HipsSelector_m.js"
+	   	 "HipsSelector_v.js" 
+	   	 "SwarmDynamicFilter.js"
+	   	 "ConfigureALiX.js"
+	   	 "VizierCatalog.js"
+	   	 "MessageBox.js"
+	   	 "SimbadCatalog.js"
+	   	 "CustomDataTable.js"
+	   	 "ModalResult.js"
+          )   
+          
+jsimport_array_org=( 
+	   	 "spectrum.js"
+	   	 "jquery-ui.js"
+	     "jquery.ui.dialog.js"
+	     "jquery.simplemodal.js"
+	     "jquery.alerts.js"
+	     "jquery.dataTables.js"
+	     "FixedHeader.js"
+	     "jquery.prints.js"
+	     "jquery.tooltip.js"
+	     "jquery.form.js"
+	     "jquery-migrate-1.4.1.js"
+          )  
+```
+
+
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
