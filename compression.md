@@ -23,6 +23,7 @@ LMpack is based on Linux shell. First of all, we should create a file *minifier.
     - minifier
       - minifier.bash
 
+- **Edit minifier.bash**
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
