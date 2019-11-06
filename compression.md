@@ -86,6 +86,7 @@ jsimport_array_org=(
           )  
 ```
 - **Compile the js files**
+
 In this step, we need to copy the js files to the output folder. There are 2 functions minifySet and minifySet2
 ```
 js_array=() # list of packed js files
@@ -122,7 +123,37 @@ function minifySet2(){
 	done
 }
 ```
+- **Merge all minified JS files**
 
+In this part, we need to merge all the JS files and then remove them from the output folder.
+
+```
+function  pack() {
+	rm -f $outputFile
+	for item in "${js_array[@]}"
+	do 
+		echo pack $outputDir/$item to $packedJS
+		cat $outputDir/$item >> $packedJS || exit 1
+		echo "" >> $packedJS
+		echo "console.log('=============== > " $item "');" >> $packedJS
+		echo "" >> $packedJS
+		rm $outputDir/$item
+	done
+}	
+
+function  packimport() {
+	rm -f $outputFile
+	for item in "${js_array2[@]}"
+	do 
+		echo packimport $outputDir/$item to $packedJSimport
+		cat $outputDir/$item >> $packedJSimport || exit 1
+		echo "" >> $packedJSimport
+		echo "console.log('=============== > " $item "');" >> $packedJSimport
+		echo "" >> $packedJSimport
+		rm $outputDir/$item
+	done
+}
+```
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
