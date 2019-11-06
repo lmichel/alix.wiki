@@ -85,7 +85,43 @@ jsimport_array_org=(
 	     "jquery-migrate-1.4.1.js"
           )  
 ```
+- **Compile the js files**
+In this step, we need to copy the js files to the output folder. There are 2 functions minifySet and minifySet2
+```
+js_array=() # list of packed js files
+function minifySet(){
+	inputDir=$1
+	shift
+	fileList=("$@")
+	for item in "${fileList[@]}"
+	do
+		echo compiling $inputDir/${item} to $outputDir/${item}
+		#
+		# Closure compilation is commented whole the validation phase
+    	#java -jar compiler.jar --js $inputDir/${item} --js_output_file $outputDir/${item} || exit 1
+    	cp $inputDir/${item}  $outputDir/${item} || exit 1
+    	# Store an ordered list of minified files
+    	js_array[${#js_array[@]}]=$item
+	done
+}
 
+js_array2=() # list of packed js files
+function minifySet2(){
+	inputDir=$1
+	shift
+	fileList=("$@")
+	for item in "${fileList[@]}"
+	do
+		echo compiling $inputDir/${item} to $outputDir/${item}
+		#
+		# Closure compilation is commented whole the validation phase
+    	#java -jar compiler.jar --js $inputDir/${item} --js_output_file $outputDir/${item} || exit 1
+    	cp $inputDir/${item}  $outputDir/${item} || exit 1
+    	# Store an ordered list of minified files
+    	js_array2[${#js_array2[@]}]=$item
+	done
+}
+```
 
 #### - Compression of styles(css)
 We use webpack to compress the css files.
