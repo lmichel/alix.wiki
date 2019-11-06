@@ -17,6 +17,10 @@ LMpack is based on Linux shell. First of all, we should create a file *minifier.
 > packager
   - lmpack
     - alix_packed
+      - packedJS_alix.js
+      - packedJSmin_alix.js
+      - packedJSimport.js
+      - packedJSimportmin.js
     - minifier
       - minifier.bash
 
