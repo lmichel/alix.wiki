@@ -22,6 +22,7 @@ LMpack is based on Linux shell. First of all, we should create a file *minifier.
       - packedJSimportmin.js
     - minifier
       - minifier.bash
+- **Declare the file path**
 
 - **Add the js files**
 in minifier.bash, there are 2 array which are used to save the js file, js_array_org and jsimport_array_org. 
