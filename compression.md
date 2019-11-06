@@ -10,6 +10,8 @@ We use LMpack to compress the js files
 ##### 1. Why
 
 ##### 2. How
+- **create minifier.bash**
+LMpack is based on Linux shell. First of all, we should create a file *minifier.bash* in our project.
 #### - Compression of styles(css)
 We use webpack to compress the css files.
 
